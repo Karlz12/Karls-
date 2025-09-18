@@ -1,0 +1,5 @@
+{
+  "name": "Serverless YouTube Automation Architecture",
+  "description": "A visualizer for a complete, production-ready architecture and workflow for a serverless, event-driven app that detects trending topics, auto-generates scripts & media, and uploads videos to a specific YouTube channel.",
+  "requestFramePermissions": []
+}
